@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en"> 
+ <head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Govt. Sandipani Vidhyalaya HSS School</title> <!-- Google Fonts --> 
+  <meta name="description" content="Govt. Sandipani Vidhyalaya HSS School Sohagpur official website. Class 11th B IT students information."> 
+  <meta name="keywords" content="Sandipani Sohagpur, Govt Sandipani School, Sandipani Vidhyalaya Sohagpur, HSS School Sohagpur"> 
+  <meta name="author" content="Sumit AWS"> 
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"> 
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+    }
+
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.4rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 15px;
+      color: #d1d5db;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      color: #e5e7eb;
+      font-size: 14px;
+      opacity: 0.9;
+      animation: bounce 2s infinite;
+    }
+
+    .mouse {
+      width: 26px;
+      height: 42px;
+      border: 2px solid #e5e7eb;
+      border-radius: 20px;
+      margin: 8px auto 0;
+      position: relative;
+    }
+
+    .wheel {
+      width: 4px;
+      height: 8px;
+      background: #e5e7eb;
+      border-radius: 4px;
+      position: absolute;
+      top: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      animation: scrollWheel 1.5s infinite;
+    }
+
+    @keyframes scrollWheel {
+      0% { opacity: 0; top: 8px; }
+      50% { opacity: 1; }
+      100% { opacity: 0; top: 18px; }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translate(-50%, 0); }
+      50% { transform: translate(-50%, -8px); }
+    }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 15px;
+      padding: 30px;
+      margin-bottom: 40px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .info-box {
+      background: rgba(0,0,0,0.4);
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .students {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    ul {
+      list-style: none;
+      line-height: 1.8;
+    }
+
+    ul li::before {
+      content: '✔';
+      color: #22c55e;
+      margin-right: 8px;
+    }
+
+    footer {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.4rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      animation: fadeIn 2s ease-in-out;
+    }
+      .students { grid-template-columns: 1fr; }
+    }
+  </style> 
+ </head> 
+ <body> 
+  <header> 
+   <div> 
+    <h1>GOVT. SANDIPANI VIDHYALAYA HSS SCHOOL</h1> 
+    <p>Excellence • Discipline • Future Ready Education</p> 
+   </div> 
+   <div class="scroll-indicator"> <span>Scroll Down</span> 
+    <div class="mouse"> 
+     <div class="wheel"></div> 
+    </div> 
+   </div> 
+  </header> 
+  <section> 
+   <div class="card"> 
+    <h2>Class Information</h2> 
+    <div class="info-grid"> 
+     <div class="info-box">
+       Class: <b>11th "B"</b> 
+     </div> 
+     <div class="info-box">
+       Subject: <b>Information Technology</b> 
+     </div> 
+     <div class="info-box">
+       IT Teacher: <b>Mr. Abhishek Manjhi</b> 
+     </div> 
+    </div> 
+   </div> 
+   <div class="card"> 
+    <h2>IT Students</h2> 
+    <div class="students"> 
+     <div class="card" style="border-left:5px solid #60a5fa"> 
+      <h3 style="color:#60a5fa; font-size:1.6rem; margin-bottom:15px">Boys Section</h3> 
+      <ul> 
+       <li>Sumit</li> 
+       <li>Syam Sunder</li> 
+       <li>Vikash</li> 
+       <li>Karan</li> 
+       <li>Ram Ji</li> 
+       <li>Shekhar</li> 
+       <li>Umesh</li> 
+       <li>Adarsh</li> 
+       <li>Krishna</li> 
+       <li>Sahil</li> 
+       <li>Vinay</li> 
+       <li>Sanju</li> 
+       <li>Krishn Gopal</li> 
+       <li>Anikesh</li> 
+       <li>Eklish</li> 
+       <li>Nakul</li> 
+       <li>Aman sarathe</li> 
+       <li>Aman kahar</li> 
+       <li>Ajay kahar</li> 
+      </ul> 
+     </div> 
+     <div class="card" style="border-left:5px solid #f472b6"> 
+      <h3 style="color:#f472b6; font-size:1.6rem; margin-bottom:15px">Girls Section</h3> 
+      <ul> 
+       <li>Anu</li> 
+       <li>Apeksha</li> 
+       <li>Mohini</li> 
+       <li>Pooja</li> 
+       <li>Seema</li> 
+       <li>Saloni</li> 
+       <li>Ragini</li> 
+      </ul> 
+     </div> 
+    </div> 
+   </div> 
+  </section> 
+  <section class="card" id="scroll-note" style="text-align:center"> 
+   <h2>Easy Scrolling Experience</h2> 
+   <p style="color:#e5e7eb; max-width:700px; margin:auto"> This website is designed with smooth scrolling, clean fonts, and proper spacing so every student can easily find and read their name without confusion. </p> 
+  </section> 
+  <footer>
+    © 2025 Govt. Sandipani Vidhyalaya HSS School 
+   <br><span style="font-size:13px; color:#64748b">Website Designed &amp; Developed by <b style="color:#38bdf8">SUMIT AWS</b></span> 
+  </footer> 
+ 
+</body></html>
